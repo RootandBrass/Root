@@ -40,6 +40,5 @@ personal_notes: |-
 notes: |-
   ### Grimoire reflection
   *Let warmth lead, let roots hold, and let boundaries protect what is growing.*
-
-  Orchid Calcite is a reminder that brightness and protection can belong in the same space. The orange field evokes warmth and possibility; the darker inclusions recall the strength of remaining grounded while change unfolds.
+image: "/images/uploads/orchid-calcite-1796665338971.png"
 ---
