@@ -35,5 +35,5 @@ care: |-
   - For symbolic cleansing, choose **moonlight, sound, or a smoke-free ritual** rather than water or salt
   - Do not make gem elixirs or ingest mineral powders; the identity and treatments of a specimen may be uncertain
 pairings: "Rose Quartz, Clear Quartz, Sodalite, Red Jasper, Amethyst"
-image: "/images/uploads/ruby-in-kyanite-1791835527487.png"
+image: "/images/uploads/ruby-in-kyanite-1797131276856.png"
 ---
