@@ -38,5 +38,5 @@ care: |-
   - Keep out of prolonged, strong sunlight because its pink color may fade over time
   - Store separately from harder stones or sharp objects that could damage its polished surface
 pairings: "Clear Quartz, Amethyst, Moonstone, Rhodonite, Green Aventurine"
-image: "/images/uploads/rose-quartz-1789435164207.png"
+image: "/images/uploads/rose-quartz-1797131139237.png"
 ---
